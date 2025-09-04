@@ -94,6 +94,15 @@ npm run dev
 
 The server will start at `http://localhost:3000`
 
+### 5. Seed Database (Optional)
+
+To add sample data to your database:
+```bash
+npm run prisma:seed
+```
+
+This will create 2 users and 5 sample posts.
+
 ## 🚀 Vercel Deployment
 
 ### 1. Prerequisites

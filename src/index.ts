@@ -45,7 +45,26 @@ app.get('/', (req, res) => {
     success: true,
     message: 'Welcome to Express TypeScript Prisma API',
     version: '1.0.0',
-    documentation: '/api/health',
+    endpoints: {
+      health: '/api/health',
+      users: {
+        'GET /api/users': 'Get all users (with pagination)',
+        'POST /api/users': 'Create a new user',
+        'GET /api/users/:id': 'Get user by ID',
+        'PUT /api/users/:id': 'Update user',
+        'DELETE /api/users/:id': 'Delete user'
+      },
+      posts: {
+        'GET /api/posts': 'Get all posts (with pagination)',
+        'POST /api/posts': 'Create a new post',
+        'GET /api/posts/:id': 'Get post by ID',
+        'PUT /api/posts/:id': 'Update post',
+        'DELETE /api/posts/:id': 'Delete post',
+        'GET /api/posts/published': 'Get published posts only',
+        'GET /api/posts/author/:authorId': 'Get posts by author'
+      }
+    },
+    pagination: 'Add ?page=1&limit=10 to any list endpoint for pagination'
   });
 });
 
