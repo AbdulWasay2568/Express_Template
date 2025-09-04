@@ -1,5 +1,5 @@
 import prisma from '../utils/database';
-import { CreatePostRequest, UpdatePostRequest, PaginationParams } from '@/types';
+import { CreatePostRequest, UpdatePostRequest, PaginationParams } from '../types';
 import { Post, User } from '@prisma/client';
 
 export class PostService {
